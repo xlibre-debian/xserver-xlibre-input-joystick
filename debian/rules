@@ -14,9 +14,9 @@ override_dh_install:
 	find debian/tmp -name '*.la' -delete
 	dh_install
 	# Local configuration:
-	dh_install -pxserver-xorg-input-joystick \
+	dh_install -pxserver-xlibre-input-joystick \
 		debian/local/50-joystick.conf \
-		`pkg-config --variable=sysconfigdir xorg-server`
+		`pkg-config --variable=sysconfigdir xlibre-server`
 
 # That's a plugin, use appropriate warning level:
 override_dh_shlibdeps:
